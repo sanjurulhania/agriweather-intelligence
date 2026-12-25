@@ -1,0 +1,52 @@
+[
+  {
+    "location_id": "fresno_ca",
+    "name": "Fresno, CA",
+    "region": "Central Valley",
+    "state": "CA",
+    "country": "US",
+    "latitude": 36.7378,
+    "longitude": -119.7871,
+    "primary_crops": ["almonds", "grapes", "tomatoes"]
+  },
+  {
+    "location_id": "des_moines_ia",
+    "name": "Des Moines, IA",
+    "region": "Corn Belt",
+    "state": "IA",
+    "country": "US",
+    "latitude": 41.5868,
+    "longitude": -93.6250,
+    "primary_crops": ["corn", "soybeans"]
+  },
+  {
+    "location_id": "wichita_ks",
+    "name": "Wichita, KS",
+    "region": "Central Plains",
+    "state": "KS",
+    "country": "US",
+    "latitude": 37.6872,
+    "longitude": -97.3301,
+    "primary_crops": ["wheat", "sorghum", "corn"]
+  },
+  {
+    "location_id": "lubbock_tx",
+    "name": "Lubbock, TX",
+    "region": "High Plains",
+    "state": "TX",
+    "country": "US",
+    "latitude": 33.5779,
+    "longitude": -101.8552,
+    "primary_crops": ["cotton", "sorghum", "corn"]
+  },
+  {
+    "location_id": "champaign_il",
+    "name": "Champaign, IL",
+    "region": "Corn Belt",
+    "state": "IL",
+    "country": "US",
+    "latitude": 40.1164,
+    "longitude": -88.2434,
+    "primary_crops": ["corn", "soybeans"]
+  }
+]
